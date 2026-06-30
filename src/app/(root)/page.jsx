@@ -123,9 +123,9 @@ export default function Page() {
           <br />
           Mine
         </h1>
-        <button className="mt-3 px-10 py-4 text-xs bg-gradient-to-r from-[var(--red-500)] to-[var(--red-700)] hover:from-[var(--red-700)] hover:to-[var(--red-900)] text-white font-semibold sm:text-sm sm:tracking-[0.2em] uppercase transition-all duration-300 hover:scale-105 shadow-[0_8px_30px_rgba(176,16,42,0.35)]">
+        <Link href='/merch' className="mt-3 px-10 py-4 text-xs bg-gradient-to-r from-[var(--red-500)] to-[var(--red-700)] hover:from-[var(--red-700)] hover:to-[var(--red-900)] text-white font-semibold sm:text-sm sm:tracking-[0.2em] uppercase transition-all duration-300 hover:scale-105 shadow-[0_8px_30px_rgba(176,16,42,0.35)]">
           Shop Music &amp; Merch
-        </button>
+        </Link>
       </section>
 
       <section className="max-w-4xl mx-auto px-6 py-6 sm:py-16 md:py-16 grid md:grid-cols-2 gap-8 sm:gap-12 md:gap-20 items-center">

@@ -128,14 +128,14 @@ export default function Page() {
         </button>
       </section>
 
-      <section className="max-w-4xl mx-auto px-6 py-8 sm:py-16 md:py-16 grid md:grid-cols-2 gap-8 sm:gap-12 md:gap-20 items-center">
+      <section className="max-w-4xl mx-auto px-6 py-6 sm:py-16 md:py-16 grid md:grid-cols-2 gap-8 sm:gap-12 md:gap-20 items-center">
         {/* Album Info (right on desktop) */}
-        <div className="md:order-2 flex flex-col items-center md:items-start text-center md:text-left">
+       <div className="order-2 md:order-2 flex flex-col items-center md:items-start text-center md:text-left">
           <p className="text-xs tracking-[0.3em] uppercase text-[var(--red-200)] font-semibold">
             New Release
           </p>
 
-          <h2 className="mt-4 font-serif text-2xl md:text-3xl lg:text-4xl tracking-wide">
+          <h2 className="mt-4 font-serif font-semibold text-xl md:text-3xl lg:text-4xl tracking-wide">
           Forever Mine
           </h2>
           <p className="mt-4 sm:mt-6 text-gray-400 text-sm sm:text-base md:text-lg leading-relaxed max-w-md">
@@ -153,7 +153,8 @@ export default function Page() {
           ref={stageRef}
           onMouseMove={handleStageMove}
           onMouseLeave={handleStageLeave}
-          className="md:order-1 relative aspect-square w-full max-w-[200px] sm:max-w-[320px] sm:max-w-[400px] md:max-w-[450px] mt-12 md:mt-0 mx-auto [perspective:1400px]"
+         className="order-1 md:order-1 relative aspect-square w-full max-w-[200px] sm:max-w-[400px] md:max-w-[450px] mt-12 md:mt-0 mx-auto [perspective:1400px]"
+
         >
           <div className="float-stage relative w-full h-full">
         

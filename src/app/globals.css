@@ -5,6 +5,46 @@
   --foreground: #171717;
 }
 
+.font-shantell {
+  font-family: var(--font-shantell-sans);
+}
+
+.font-anton {
+  font-family: var(--font-anton);
+}
+
+.font-modak {
+  font-family: var(--font-modak);
+}
+
+.font-kavoon {
+  font-family: var(--font-kavoon);
+}
+
+.font-matemasie {
+  font-family: var(--font-matemasie);
+}
+
+.font-eater {
+  font-family: var(--font-eater);
+}
+
+.font-frijole {
+  font-family: var(--font-frijole);
+}
+
+.font-kings {
+  font-family: var(--font-kings);
+}
+
+.font-carter-one {
+  font-family: var(--font-carter-one);
+}
+
+.font-spicy-rice {
+  font-family: var(--font-spicy-rice);
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -23,4 +63,31 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.hero-heading {
+  font-family: var(--font-carter-one);
+  font-size: clamp(3.5rem, 10vw, 138.24px);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 0.9;
+  letter-spacing: normal;
+  text-transform: uppercase;
+  
+  
+ 
+  display: inline-block; /* Required if your heading isn't already a block element */
+}
+
+.font-montserrat {
+  font-family: var(--font-montserrat);
+}
+
+.font-prata {
+  font-family: var(--font-prata);
+}
+
+.font-pt-serif {
+  font-family: var(--font-pt-serif);
 }
